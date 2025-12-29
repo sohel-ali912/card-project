@@ -1,0 +1,120 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+ 
+  
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  color: #111;
+}
+
+.card-box{
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.card{
+
+  height: 450px;
+  width: 230px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+
+}
+.card .top{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 5px;
+}
+
+.top .status{
+  font-size: 10px;
+  padding: 3px 7px;
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+
+.top .rate{
+ font-size: 12px;
+
+}
+
+.card img{
+  height: 90px;
+  width: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 20px auto;
+}
+
+.about{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:10px;
+  margin-bottom: 20px;
+}
+
+.about .job_title{
+font-size: 12px;
+}
+
+.about .company{
+  font-size: 12px;
+}
+
+.skills{
+  text-align: center;
+  font-size: 10px;
+  margin-bottom: 10px;
+  /* border: 1px solid gray; */
+
+}
+.skill{
+
+  border: 1px solid gray;
+  width: fit-content;
+  margin: 0px auto;
+  padding: 2px 7px;
+  border-radius: 9px;
+}
+
+.bio{
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.cta{
+
+  background: transparent;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+  height: 100%;
+  
+
+}
+
+.cta:hover{
+  background-color: aqua;
+  border-end-end-radius: 10px;
+  border-bottom-left-radius: 10px;
+  transition: all 0.2s ;
+}
+
+.separator{
+  border: 0.5px solid gray;
+  width: 20%;
+ margin: 0px auto;
+}
